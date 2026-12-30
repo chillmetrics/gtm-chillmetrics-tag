@@ -3,7 +3,7 @@
 Install [Chillmetrics](https://chillmetrics.co/en), the analytics solution by the Chillmetrics tracking and data agency, in your Google Tag Manager web container. It measures your traffic and conversions, works with your consent banner and follows the visitor's choice.
 
 ## 1. Install Chillmetrics (once)
-Create a tag with the **Chillmetrics** template and paste your tag ID (`CM-XXXXXXXX`), shown in Chillmetrics.
+Create a tag with the **Chillmetrics Analytics** template and paste your tag ID (`CM-XXXXXXXX`), shown in Chillmetrics.
 
 - **Configuration and page views**: installs Chillmetrics and sends every page view. Recommended.
 - **Configuration only**: installs Chillmetrics without sending page views.

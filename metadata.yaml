@@ -1,5 +1,5 @@
 homepage: "https://chillmetrics.co"
 documentation: "https://github.com/chillmetrics/gtm-chillmetrics-tag"
 versions:
-  - sha: 5076d05863586c9814dad449039b0d511056a725
+  - sha: 9ff6a019cc265bcd958ccbb35c1945a200250605
     changeNotes: Initial release.

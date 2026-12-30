@@ -1,0 +1,5 @@
+homepage: "https://chillmetrics.co"
+documentation: "https://github.com/chillmetrics/gtm-chillmetrics-tag"
+versions:
+  - sha: SHA_DU_COMMIT
+    changeNotes: Initial release.
